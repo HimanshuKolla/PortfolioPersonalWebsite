@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Portfolio</title> 
+    <meta name="viewport" content="width=device-width">  
+    <meta name="milestone" content="Portfolio">
+    <!-- TODO: Replace this with your title -->
+    <title>Portfolio</title>  
+    <!-- 
+			TODO: Add Bootstrap CSS link tag from: 
+      https://getbootstrap.com/docs/5.3/getting-started/introduction/
+		-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+    <!-- 
+			TODO: Add Bootstrap Icons link tag from: 
+			https://icons.getbootstrap.com/
+    			(Remember, the CDN link is towards the bottom of the page!)
+		-->
+    <!-- Custom styles (these can extend the default Bootstrap styles) -->
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+
+  <body>
+    <!-- TODO: Paste Navbar code and customize links -->  
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <div class= "home">
+        <i class="bi bi-house-fill" type="button" role="button" href="#hero-section" button class="btn btn-primary" type="submit"></button></i>
+          <a class="navbar-brand" href="#hero-section">Portfolio</a>
+          </div>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page"
+                href="#mission-section">Mission</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#skills-section">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#projects-section">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#contact-section">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#Carousel">My Inspirations(The GOATS)</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="nav-link" href="#footer-section">Copyright</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </nav>
+
+    <!-- Hero section -->
+  	<section id="hero-section">
+      <section class="hero">
+        <div class="background-overlay">
+        </div>
+        <div class="hero-content">
+          <img src="https://i.imgur.com/z4KHM0c.jpeg" alt="Headshot" class="headshot">
+          <h1>Himanshu Kolla</h1>
+          <p class="tagline">Computer Science At Arizona State University</p>
+        </div>
+      </section>
+    
+  	<!-- Mission/Meet-me section -->
+    <section id="mission-section" class="mission-section">
+        <h2 class="mission-heading">About Me</h2>
+        <div class="mission-info">
+          <div class="mission-image">
+            <img src="https://t3.ftcdn.net/jpg/00/93/96/96/360_F_93969672_qYuLP5VhBcETsw2s5HFozdiqmaZa3H4k.jpg" alt="Mission Image">
+          </div>
+          <div class="mission-text">
+            <p>
+              Hi, my name is Himanshu and welcome to my portfolio. My mission is to help people with my coding and design skills in many different ways. I can do so by creating software applications that solve common problems or make tasks easier for people. Contributing to open-source projects as my code can be used and improved upon by developers around the world. I can teach other people how to code and allow them to help others with their skills. I could offer coding skills to help solve technical challenges faced by individuals or organizations. This could involve debugging, optimizing code, or finding creative solutions to complex problems and finally, I can focus on creating technology that is accessible to people with disabilities, ensuring that everyone can benefit from the advancements in software and hardware.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Skills section -->
+    <section id="skills-section" class="skills">
+      <div class="container text-center">
+        <h2 class="skills">Skills</h2>
+        <div class="row">
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <img src="https://img.icons8.com/plasticine/100/html-5.png" alt="HTML">
+            <p>Structuring web content</p>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <img src="https://img.icons8.com/plasticine/100/css3.png" alt="CSS">
+            <p>Beautifying web content</p>
+          </div>
+          
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <img src="https://img.icons8.com/plasticine/100/bootstrap.png" alt="Bootstrap">
+            <p>Making web content responsive</p>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <img src="https://img.icons8.com/dusk/64/javascript-logo.png" alt="JavaScript">
+            <p>Interactive web game design</p>
+          </div>
+          
+            <div class="col-lg-3 col-md-6 col-sm-12">
+              <img src="https://img.icons8.com/external-tal-revivo-filled-tal-revivo/100/external-autodesk-an-american-multinational-software-corporation-for-the-architecture-and-other-engineering-services-logo-filled-tal-revivo.png" alt="Fusion 360">
+              <p>3D Models for combat robots</p>
+            </div>
+
+              <div class="col-lg-3 col-md-6 col-sm-12">
+                <img src="https://img.icons8.com/dusk/64/python.png" alt="Python">
+                <p>Simple, interactive GUI designing</p>
+              </div>
+
+              <div class="col-lg-3 col-md-6 col-sm-12">
+                <img src="https://img.icons8.com/badges/96/c-plus-plus-logo.png" alt="C++">
+                <p>General, extensive programming</p>
+              </div>
+
+              <div class="col-lg-3 col-md-6 col-sm-12">
+                <img src="https://img.icons8.com/?size=100&id=39848&format=png&color=000000" alt="Unity">
+                <p>Extensive game design</p>
+              </div>
+
+              <div class="col-lg-3 col-md-6 col-sm-12">
+                <img src="https://img.icons8.com/?size=100&id=13677&format=png&color=000000" alt="Photoshop">
+                <p>Poster and thumbnail design</p>
+              </div>
+
+              <div class="col-lg-3 col-md-6 col-sm-12">
+                <img src="https://img.icons8.com/?size=100&id=iWw83PVcBpLw&format=png&color=000000" alt="Canva">
+                <p>Poster and infographic design</p>
+              </div>
+
+              <div class="col-lg-3 col-md-6 col-sm-12">
+                <img src="https://img.icons8.com/?size=100&id=65231&format=png&color=000000" alt="Blender">
+                <p>3D modeling and UV unwrapping</p>
+              </div>
+
+              <div class="col-lg-3 col-md-6 col-sm-12">
+                <img src="https://img.icons8.com/?size=100&id=YVUnhDRlYcgE&format=png&color=000000" alt="Substance Painter">
+                <p>3D texture painting</p>
+              </div>
+
+      </div>
+    </section>
+
+     <!-- Projects section -->
+     <section id="projects-section" class="projects">
+      <div class="container text-center">
+        <h2 class="projects">Projects</h2>
+        <div class="row">
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <a href="https://6ad038ad-cef6-4fd8-92f4-7739a624b512-00-1xpchhw21w2kz.janeway.replit.dev"> <img src="https://cdn-icons-png.flaticon.com/512/6168/6168860.png" alt="HTML"> </a>
+            <p>Matching Game</p>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <a href="https://7825aa9f-651f-491c-aded-c84e15cbffa6-00-ywgu0kszhn6a.spock.replit.dev"> <img src="https://www.pngall.com/wp-content/uploads/15/Ditto-No-Background.png" alt="PokeAPI"> </a>
+            <p>PokeAPI</p>
+          </div>
+          
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <a href="https://sajh.vercel.app"> <img src="https://img.icons8.com/?size=100&id=dJjTWMogzFzg&format=png&color=000000" alt="WebGame"> </a>
+            <p>Touchscreen Responsive game</p>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <a href="https://www.instagram.com/combatreadyrobotics/"> <img src="https://stg-students.fsewp.asu.edu/wp-content/uploads/2023/03/CRR-Logo.jpg" alt="Social Media Management"> </a>
+            <p>Media Director 2024-25</p>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <a href="https://github.com/DerekMDowns/CSE360GroupProj"> <img src="https://img.icons8.com/bubbles/100/github.png" alt="ASU bookstore"> </a>
+            <p>ASU bookstore</p>
+          </div>
+
+          <div class="col-lg-3 col-md-6 col-sm-12">
+            <a href="https://hasthakalalustores.com/?srsltid=AfmBOoo1bPv_OM84TeDNv4HMg6LNg0wNZahR4J9kz_j42aVrF3M5V1pg"> <img src="https://s3-eu-west-1.amazonaws.com/tpd/logos/6176e20d371aafd60c2f0348/0x0.png" alt="Hastha Kalalu"> </a>
+            <p>Hastha Kalalu Web Intern 2022-23</p>
+          </div>
+
+    </section>
+  
+    <!-- Contact Section -->
+    <section id="contact-section" class="contact">
+      <div class="container text-center">
+        <div class="row">
+      <h2> Contact</h2>
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <a href="mailto:chowdaryhimanshu1@gmail.com"> <img src="https://img.icons8.com/bubbles/100/new-post.png" alt="Email" <button type="button" class="btn btn-outline-warning" style="--bs-btn-padding-y: 5px; --bs-btn-padding-x: 5px; --bs-btn-font-size: 5px;"></button> </a>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <a href="https://github.com/Memenibba225" target="_blank""> <img src="https://img.icons8.com/bubbles/100/github.png" alt="Github" button type="button" class="btn btn-outline-warning btn-sm"  style="--bs-btn-padding-y: 5px; --bs-btn-padding-x: 5px; --bs-btn-font-size: 5px;"></button> </a>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <a href="https://www.linkedin.com/in/himanshu-chowdary-19863a278/" target="_blank""> <img src="https://img.icons8.com/?size=100&id=108812&format=png&color=000000" alt="Linkedln" button type="button" class="btn btn-outline-warning"  style="--bs-btn-padding-y: 5px; --bs-btn-padding-x: 5px; --bs-btn-font-size: 5px;"></button> </a>
+       </div>
+
+       <div class="col-lg-3 col-md-6 col-sm-12">
+        <a href="https://asu.joinhandshake.com/profiles/46597120" target="_blank""> <img src="https://img.icons8.com/?size=100&id=XaOSGwKF6rN2&format=png&color=000000" alt="Handshake" button type="button" class="btn btn-outline-warning"  style="--bs-btn-padding-y: 5px; --bs-btn-padding-x: 5px; --bs-btn-font-size: 5px;"></button> </a>
+       </div>
+
+       <div class="col-lg-3 col-md-6 col-sm-12">
+        <a href="https://wa.me/9342198171?text=Hello%20there!%20I%20found%20your%20portfolio%20and%20want%20to%20connect" target="_blank""> <img src="https://img.icons8.com/?size=100&id=108653&format=png&color=000000" alt="Whatsapp" button type="button" class="btn btn-outline-warning"  style="--bs-btn-padding-y: 5px; --bs-btn-padding-x: 5px; --bs-btn-font-size: 5px;"></button> </a>
+       </div>
+
+      <div class="col-lg-3 col-md-6 col-sm-12">
+       <a href="https://www.instagram.com/himanshu_22319/"> <img src="https://img.icons8.com/bubbles/100/instagram-new--v2.png" alt="Insta" button type="button" class="btn btn-outline-warning"  style="--bs-btn-padding-y: 5px; --bs-btn-padding-x: 5px; --bs-btn-font-size: 5px;"></button> </a>
+      </div>
+       
+  </div>
+    </section>
+
+    <!--Carousel-->
+    <section id="Carousel" class="Carousel">
+      <h2 class="Carousel-heading">My Inspirations(The GOATS)</h2>
+      <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://i.pinimg.com/originals/ff/3a/ac/ff3aac7fbe731fc096aa559c8a9dda4d.jpg" class="d-block w-100" alt="Goatjo Satoru">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Goatjo Satoru</h5>
+              <p>Throughout heaven and earth, I alone am the honoured one</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://staticg.sportskeeda.com/editor/2023/12/c5d83-17019904686702-1920.jpg" class="d-block w-100" alt="Aoi Togoat">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Aoi Togoat</h5>
+              <p>We are the exception.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://www.dexerto.com/cdn-cgi/image/width=3840,quality=75,format=auto/https://editors.dexerto.com/wp-content/uploads/2023/11/23/jujutsu-kaisen-nanami-beach.jpeg" class="d-block w-100" alt="Kento Nanamin">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Kento Nanamin</h5>
+              <p>You've got it from here.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+  
+    <!-- Footer section -->
+    <section id="footer-section">
+      <footer class="footer">
+        <div class="footer-content">
+          <p>&copy; 2025 Himanshu Kolla. 2025</p>
+        </div>
+      </footer>
+    </section>
+  
+    <!-- 
+  		TODO: Paste Bootstrap JavaScript script tag from:
+      https://getbootstrap.com/docs/5.3/getting-started/introduction/
+  	-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+   <!-- 
+    The links for the various icons.
+    <a  href="https://icons8.com/icon/D2Hi2VkJSi33/html">HTML</a> icon by <a href="https://icons8.com">Icons8</a>
+    <a  href="https://icons8.com/icon/YjeKwnSQIBUq/css">CSS</a> icon by <a href="https://icons8.com">Icons8</a>
+    <a  href="https://icons8.com/icon/BASPRdx1MrMq/bootstrap">Bootstrap</a> icon by <a href="https://icons8.com">Icons8</a>
+    <a  href="https://icons8.com/icon/gYCTehfTlYk5/javascript">Javascript</a> icon by <a href="https://icons8.com">Icons8</a>
+    <a  href="https://icons8.com/icon/EBoplnjVwe5N/autodesk">Autodesk</a> icon by <a href="https://icons8.com">Icons8</a>
+    <a  href="https://icons8.com/icon/121464/python">Python</a> icon by <a href="https://icons8.com">Icons8</a>
+    <a  href="https://icons8.com/icon/FBycNmdwUQz1/java">Java</a> icon by <a href="https://icons8.com">Icons8</a>
+    <a  href="https://icons8.com/icon/7auNjcbYzj5E/c">C++</a> icon by <a href="https://icons8.com">Icons8</a>
+
+    <a  href="https://icons8.com/icon/108813/email">Email</a> icon by <a href="https://icons8.com">Icons8</a>
+   <a  href="https://icons8.com/icon/118553/github">GitHub</a> icon by <a href="https://icons8.com">Icons8</a>
+    <a  href="https://icons8.com/icon/TEYr8ETaIfBJ/instagram">Instagram</a> icon by <a href="https://icons8.com">Icons8</a>
+    <a  href="https://img.icons8.com/?size=100&id=108653&format=png&color=000000">Whatsapp</a> icon by <a href="https://icons8.com">Icons8</a>
+    <a  href="https://www.linkedin.com/in/himanshu-chowdary-19863a278/">Linkedln</a> icon by <a href="https://icons8.com">Icons8</a>
+    -->
+  </body>
+</html>

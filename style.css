@@ -1,0 +1,200 @@
+.home {
+  font-size: 25px;
+  color: lightskyblue;
+}
+
+.navbar-brand {
+  color: lightskyblue;
+  font-size: 25px;
+}
+
+.hero {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.background-overlay {
+  position: absolute;
+  display: flex;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://news.asu.edu/sites/default/files/styles/block_image_16_9_lge/public/20230309downtowncampusphotos_025-sized.jpg?h=19ad3fdd&itok=WrlwnBMw");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.background-image {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  object-fit: fill;
+  display: inline-block;
+  justify-content: center;
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: lightskyblue;
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.headshot {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 5px solid gray;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+body {
+  text-align: center;
+  background-color: black;
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-size: 20px;
+  font-style: italic;
+  margin: 0;
+  padding: 0;
+}
+
+.mission-section {
+  text-align: center;
+  color: rgb(11, 143, 101);
+  background-color: #b7f0ad;
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-size: 20px;
+  font-style: italic;
+  margin: 0;
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.mission-heading {
+  margin-bottom: 20px;
+}
+
+.mission-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mission-image img {
+  max-width: 400px;
+  max-height: 500px;
+}
+
+.mission-text {
+  margin-left: 0px;
+}
+
+@media screen and (max-width: 768px) {
+  .mission-info {
+    flex-direction: column;
+  }
+
+  .mission-text {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+}
+
+.skills {
+  text-align: center;
+  color: #89ac5c;
+  background-color: #d2ff96;
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.skills img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+
+.projects {
+  text-align: center;
+  color: #929c4c;
+  background-color: #edff7a;
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.projects img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+
+.contact {
+  text-align: center;
+  color: #a08144;
+  background-color: #ffd37a;
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.Carousel {
+  text-align: center;
+  color: #a22222;
+  background-color: #c74242;
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+  color: red;
+  font-size: 30px;
+}
+
+.tagline {
+  font-size: 1.5em;
+}
+
+.footer {
+  width: 100%;
+  height: 100px;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: lightskyblue;
+}
+
+.footer-content {
+  text-align: center;
+}
